@@ -22,8 +22,8 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-        gradle-version: '8.4'
-        
+          gradle-version: '8.4'
+
       - name: Build Debug APK
         run: gradle assembleDebug
 
@@ -31,4 +31,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: split-keyboard-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
           path: app/build/outputs/apk/debug/app-debug.apk
